@@ -33,6 +33,18 @@ The original launcher was written in Java. MoonOS Launcher Remix ports that code
 
 Specific changes and additions will be documented as development progresses.
 
+## Build Configuration and Android Compatibility
+
+The project's build setup and Android compatibility are part of the ongoing technical review. This includes reviewing:
+
+- Gradle and Android Gradle Plugin configuration.
+- Kotlin plugin configuration and Java/Kotlin interoperability.
+- Compile SDK, target SDK, and minimum supported Android version.
+- Declared dependencies, plugin versions, and build requirements.
+- Compatibility considerations across supported Android versions and devices.
+
+Exact version requirements and compatibility claims will be documented after they have been verified against the project configuration and tested builds. They should not be inferred from the original launcher or from an unverified development environment.
+
 ## License
 
 This project is licensed under the **GNU General Public License v3.0 only (GPL-3.0-only)**. See the [LICENSE](LICENSE) file for the complete license text.
