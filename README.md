@@ -8,6 +8,13 @@ MoonOS Launcher Remix is a community-driven remix of the launcher associated wit
 
 This repository is maintained independently and is not an official release of the original MoonOS project.
 
+## Current Features
+
+- **Icon pack support:** customize application icons using compatible icon packs.
+- **Ad-free experience:** no advertisements.
+- **Lightweight design:** designed to provide a lightweight launcher experience.
+- **Dynamic Island-style interface:** displays dynamic information, including music playback controls and a countdown.
+
 ## Original Project and Credits
 
 The original project is **[MoonOS](https://github.com/Himplacencio/mi-p-gina)**, created and maintained by **[Himplacencio](https://github.com/Himplacencio)**.
