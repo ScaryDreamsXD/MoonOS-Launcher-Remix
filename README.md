@@ -17,6 +17,12 @@ This repository is maintained independently and is not an official release of th
 - **Quick wallpaper selector:** choose from nine preloaded wallpapers or use an image from your gallery. More wallpaper options are planned for future updates.
 - **Dynamic Island-style interface:** displays dynamic information, including music playback controls and a countdown.
 
+## Installation Notice — Google Play Protect
+
+Google Play Protect may display a warning or block the installation of MoonOS Launcher Remix because the application includes notification access permission, which is intended for features planned in future updates.
+
+**Important:** Do not disable Google Play Protect entirely just to install this application. Review any security warning and the requested permissions carefully before proceeding. Only install the APK if you trust its source.
+
 ## Original Project and Credits
 
 The original project is **[MoonOS](https://github.com/Himplacencio/mi-p-gina)**, created and maintained by **[Himplacencio](https://github.com/Himplacencio)**.
