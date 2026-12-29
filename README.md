@@ -13,6 +13,7 @@ This repository is maintained independently and is not an official release of th
 - **Icon pack support:** customize application icons using compatible icon packs.
 - **Ad-free experience:** no advertisements.
 - **Lightweight design:** designed to provide a lightweight launcher experience.
+- **App management:** review installed applications and uninstall apps directly from the launcher.
 - **Dynamic Island-style interface:** displays dynamic information, including music playback controls and a countdown.
 
 ## Original Project and Credits
