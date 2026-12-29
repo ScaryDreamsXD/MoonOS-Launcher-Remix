@@ -24,12 +24,12 @@ For the original Android launcher, visit the official MoonOS website:
 
 ## What This Remix Aims to Provide
 
-- A port of the original launcher codebase from **Java to Kotlin**.
+- A gradual migration of the original Java codebase toward **Kotlin**.
 - New features and functionality.
 - Bug fixes and stability improvements.
 - Further enhancements while acknowledging the original project.
 
-The original launcher was written in Java. MoonOS Launcher Remix ports that codebase to Kotlin; this language migration is one of the project's changes and should not be confused with the implementation language of the original launcher.
+The original launcher was written in Java. The Remix is undergoing a progressive transition toward Kotlin; Java source files may remain in use alongside Kotlin during this process. The migration is ongoing and should not be considered complete.
 
 Specific changes and additions will be documented as development progresses.
 
