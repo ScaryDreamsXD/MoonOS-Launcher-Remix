@@ -14,6 +14,7 @@ This repository is maintained independently and is not an official release of th
 - **Ad-free experience:** no advertisements.
 - **Lightweight design:** designed to provide a lightweight launcher experience.
 - **App management:** review installed applications and uninstall apps directly from the launcher.
+- **Quick wallpaper selector:** choose from nine preloaded wallpapers or use an image from your gallery. More wallpaper options are planned for future updates.
 - **Dynamic Island-style interface:** displays dynamic information, including music playback controls and a countdown.
 
 ## Original Project and Credits
