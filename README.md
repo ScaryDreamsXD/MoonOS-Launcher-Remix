@@ -14,18 +14,22 @@ The original project is **[MoonOS](https://github.com/Himplacencio/mi-p-gina)**,
 
 We acknowledge and appreciate Himplacencio's work on MoonOS and the original launcher, which serve as the inspiration and starting point for this remix.
 
-Please visit the original project to learn more about MoonOS and its official releases:
+For the original Android launcher, visit the official MoonOS website:
 
+- **Official Android launcher download:** https://moonoslinux.com/#android
 - **Original MoonOS repository:** https://github.com/Himplacencio/mi-p-gina
 - **Original project owner:** https://github.com/Himplacencio
 
-**MoonOS Launcher Remix is an independent community project.** It is not affiliated with, endorsed by, or officially maintained by Himplacencio or the MoonOS project. The name MoonOS is used to identify the project that inspired this remix.
+**MoonOS Launcher Remix is an independent community project.** It is not affiliated with, endorsed by, or officially maintained by Himplacencio or the MoonOS project. The name MoonOS is used to identify the project that inspired this remix. The official download link above refers to the original launcher, not this Remix.
 
 ## What This Remix Aims to Provide
 
+- A port of the original launcher codebase from **Java to Kotlin**.
 - New features and functionality.
 - Bug fixes and stability improvements.
 - Further enhancements while acknowledging the original project.
+
+The original launcher was written in Java. MoonOS Launcher Remix ports that codebase to Kotlin; this language migration is one of the project's changes and should not be confused with the implementation language of the original launcher.
 
 Specific changes and additions will be documented as development progresses.
 
