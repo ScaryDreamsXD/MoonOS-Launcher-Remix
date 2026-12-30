@@ -19,14 +19,16 @@ This repository is maintained independently and is not an official release of th
 
 ## Known Issues
 
-The following issues are currently known and remain **pending resolution**. Fixes are expected to be addressed in **version 1.1.1**. This is a planned target, not a confirmation that the fixes have already been implemented.
+The following four issues have been reported and remain **pending resolution**. Fixes are expected to be addressed in **version 1.1.1**. This is a planned target, not a confirmation that the fixes have already been implemented.
 
 | ID | Area | Description | Status | Target |
 |---|---|---|---|---|
 | MOON-BUG-001 | App Drawer / UI | Text from the next app-drawer page (for example, a partial label) may appear at the right edge of the current page. Page content should remain within its own bounds. | Pending | v1.1.1 |
 | MOON-BUG-002 | App Drawer / Wallpaper | In some cases, the wallpaper remains blurred after exiting the app drawer. The wallpaper should return to its normal sharp appearance on the home screen. | Pending | v1.1.1 |
+| MOON-BUG-003 | Notifications / Permission | Notification access permission does not persist. The permission or its enabled state may not remain saved as expected. | Pending | v1.1.1 |
+| MOON-BUG-004 | Notifications / Notification bar | The notification bar disappears unexpectedly. The cause still needs investigation, including whether Android is stopping a related background service. | Pending | v1.1.1 |
 
-These issues have not yet been confirmed as fixed. Their status will be updated after the corresponding changes are implemented and tested.
+All four issues are currently unresolved. Their status will be updated only after the corresponding changes are implemented and tested.
 
 ## Installation Notice — Google Play Protect
 
