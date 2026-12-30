@@ -17,6 +17,17 @@ This repository is maintained independently and is not an official release of th
 - **Quick wallpaper selector:** choose from nine preloaded wallpapers or use an image from your gallery. More wallpaper options are planned for future updates.
 - **Dynamic Island-style interface:** displays dynamic information, including music playback controls and a countdown.
 
+## Known Issues
+
+The following issues are currently known and remain **pending resolution**. Fixes are expected to be addressed in **version 1.1.1**. This is a planned target, not a confirmation that the fixes have already been implemented.
+
+| ID | Area | Description | Status | Target |
+|---|---|---|---|---|
+| MOON-BUG-001 | App Drawer / UI | Text from the next app-drawer page (for example, a partial label) may appear at the right edge of the current page. Page content should remain within its own bounds. | Pending | v1.1.1 |
+| MOON-BUG-002 | App Drawer / Wallpaper | In some cases, the wallpaper remains blurred after exiting the app drawer. The wallpaper should return to its normal sharp appearance on the home screen. | Pending | v1.1.1 |
+
+These issues have not yet been confirmed as fixed. Their status will be updated after the corresponding changes are implemented and tested.
+
 ## Installation Notice — Google Play Protect
 
 Google Play Protect may display a warning or block the installation of MoonOS Launcher Remix because the application includes notification access permission, which is intended for features planned in future updates.
